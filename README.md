@@ -14,6 +14,9 @@ Consulta los [apuntes y materiales del módulo DASP](https://www.apuntesinformat
   - [Enunciado](ud02/enunciado.md).
   - [Sesiones simuladas y comparación sin conexión](ud02/sesiones.md).
   - [Rúbrica del dossier](ud02/rubrica.md).
+- **ud03/**: prototipo en Python con TUI, pruebas y vídeo de hasta dos minutos.
+  - [Enunciado](ud03/enunciado.md).
+  - [Rúbrica del proyecto](ud03/rubrica.md).
 
 ## Cómo trabajar
 
