@@ -10,6 +10,10 @@ Consulta los [apuntes y materiales del módulo DASP](https://www.apuntesinformat
 - **ud01/**: análisis de un problema real y tecnologías candidatas.
   - [Enunciado](ud01/enunciado.md).
   - [Rúbrica de autoevaluación](ud01/rubrica.md).
+- **ud02/**: OpenCode, comparación de modelos y arquitectura conceptual.
+  - [Enunciado](ud02/enunciado.md).
+  - [Sesiones simuladas y comparación sin conexión](ud02/sesiones.md).
+  - [Rúbrica del dossier](ud02/rubrica.md).
 
 ## Cómo trabajar
 
