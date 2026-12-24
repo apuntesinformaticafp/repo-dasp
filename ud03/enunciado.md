@@ -47,7 +47,10 @@ Para cada caso anota **entrada, resultado esperado y resultado obtenido**:
 
 ## 3. Justifica tus decisiones en `ud03/practica.md`
 
-- **Objetivo y áreas.** ¿Qué quieres mejorar? Para cada área implicada,
+- **Objetivo y áreas.** ¿Qué quieres mejorar? Si partes de una idea personal,
+  sitúala en una empresa ficticia. Por ejemplo, en una asesoría, ¿quién usaría
+  tu organizador de documentos para decidir qué justificantes pedir?
+  Para cada área implicada,
   relaciona una tarea con su tecnología e indica qué sigue siendo manual.
 - **Flujo.** Dibuja el recorrido de un dato desde la entrada hasta la
   pantalla y el histórico. Distingue lo que funciona de lo simulado.
