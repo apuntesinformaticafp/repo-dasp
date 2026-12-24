@@ -50,15 +50,19 @@ Para cada caso anota **entrada, resultado esperado y resultado obtenido**:
 - **Objetivo y áreas.** ¿Qué quieres mejorar? Si partes de una idea personal,
   sitúala en una empresa ficticia. Por ejemplo, en una asesoría, ¿quién usaría
   tu organizador de documentos para decidir qué justificantes pedir?
-  Para cada área implicada,
-  relaciona una tarea con su tecnología e indica qué sigue siendo manual.
+  Para cada área implicada, relaciona una tarea con su tecnología e indica
+  qué sigue siendo manual.
 - **Flujo.** Dibuja el recorrido de un dato desde la entrada hasta la
   pantalla y el histórico. Distingue lo que funciona de lo simulado.
 - **Seguridad.** Para cada área, describe un riesgo, su consecuencia y la
   medida elegida. Indica cómo la comprobaste o qué falta por comprobar.
 - **Cambios.** Documenta al menos un cambio respecto al diseño inicial:
   qué ocurría, qué modificaste, por qué ayuda al objetivo y qué prueba
-  lo demuestra. Puedes enlazar al `README.md` para evitar repetir resultados.
+  lo demuestra. Al explicar los límites, recupera la pregunta 6 de la UD01
+  para el caso elegido: ¿qué has podido comprobar con el prototipo y qué
+  necesitarías observar en condiciones reales para saber si mejora el proceso?
+  Basta con proponer cómo lo medirías. Puedes enlazar al `README.md` para
+  evitar repetir resultados.
   Si usaste IA, explica una sugerencia que aceptaste, modificaste o rechazaste
   y cómo la verificaste. Si trabajaste sin IA, explica tu revisión manual.
 
@@ -72,6 +76,19 @@ cambio con su prueba. Cierra con un límite del prototipo.
 Usa solo datos sintéticos. Antes de guardar el vídeo, comprueba que se
 reproduce y que no aparecen nombres, rutas personales, notificaciones ni
 credenciales. Comprime la grabación si es necesario para subirla con Git.
+
+**Si hay una incidencia con el vídeo.** Antes de etiquetar, comprueba desde
+una copia limpia que `ud03/video.mp4` está incluido, se reproduce, dura como
+máximo dos minutos y permite identificar el cambio y su prueba. Si falta o
+falla, añade el archivo o vuelve a exportarlo. Si se pasa de tiempo o la
+prueba no se distingue, recorta o repite ese fragmento.
+
+Si ya has presentado la práctica, conserva la etiqueta original. Dentro
+del plazo y si te quedan versiones, publica la entrega completa corregida
+con la siguiente etiqueta. Si ha vencido el plazo o has usado las tres
+versiones, comunica la incidencia al docente por el canal privado del curso
+e indica la etiqueta afectada. Espera sus indicaciones antes de volver a
+presentar. No publiques el vídeo en abierto.
 
 El **congreso presencial es voluntario**. Participar no modifica la nota
 ni sustituye al vídeo. Es independiente de la prueba escrita de evaluación.

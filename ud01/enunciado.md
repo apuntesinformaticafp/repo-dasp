@@ -30,6 +30,13 @@ pérdida de información o un despilfarro observable. Si no tienes ninguno,
 habla con quien sí: familia, trabajo, prácticas o una asociación. Un problema
 pequeño y bien descrito puntúa más que uno ambicioso y difuso.
 
+**Cuida la privacidad desde el primer boceto.** Puedes describir un problema
+real indicando funciones («recepción», «responsable de compras»). Usa datos
+ficticios en los ejemplos y señala qué has simulado. Deja fuera nombres,
+datos personales o de salud, credenciales, documentos reales e información
+confidencial. Antes de guardar una foto en Git, revisa también los márgenes
+del papel y el fondo de la imagen.
+
 ## 1. El problema y su contexto
 
 Describe el problema **sin presuponer una aplicación o una tecnología**.

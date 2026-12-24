@@ -22,7 +22,11 @@ Por ejemplo, identificar bien los riesgos y justificar solo parte de las
 medidas aporta 1 + 0,5 = 1,5 puntos en seguridad.
 
 Puedes usar una prueba en varias explicaciones. Una misma carencia se
-descuenta una sola vez. El vídeo permite comprobar y defender las decisiones.
+descuenta una sola vez. El vídeo es obligatorio y permite comprobar y
+defender las decisiones. Si hay una incidencia, sigue el
+[procedimiento del enunciado](enunciado.md#4-explica-el-proyecto-en-ud03videomp4).
+Se revisará qué aspectos pueden comprobarse en el conjunto de la entrega.
+La incidencia no supone una penalización automática.
 La edición audiovisual, el volumen de código, el uso de IA, el trabajo manual
 y la asistencia al congreso no tienen puntuación propia. El prototipo es
 código propio y comprensible: usar OpenCode con modelo o trabajar manualmente

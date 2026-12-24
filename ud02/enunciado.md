@@ -65,6 +65,12 @@ de las instrucciones y los tiempos. Explica qué te haría cambiar de elección.
 
 ## 4. Diseño de la solución
 
+Puedes situar tu caso en una empresa ficticia: un vivero para el riego,
+una asesoría para los movimientos entre cuentas, un restaurante para las
+fichas de platos o un centro deportivo para la disponibilidad de material.
+Si hiciste el taller con el riego, conserva sus resultados en los apartados
+1–3 y explica aquí cómo aplicarías lo aprendido al caso que elijas.
+
 Dibuja un **esquema de componentes y flujos**. Señala dónde se procesa,
 guarda y consulta un dato. Explica estas decisiones:
 
@@ -99,6 +105,10 @@ guarda y consulta un dato. Explica estas decisiones:
    aplicarías? Explica el cambio, cómo lo verificarías y qué condición de
    privacidad queda por comprobar.
 3. Revisa tu borrador con `Plan` sin edición o usa la revisión simulada.
+   Para la revisión propia, abre una sesión nueva y pega solo el fragmento
+   ficticio necesario o permite leer únicamente una copia de ese fragmento.
+   Mantén los demás bloqueos del apartado 2. Si no puedes verificar
+   los permisos, utiliza las sugerencias de las sesiones simuladas.
    Clasifica **tres sugerencias** como aceptadas, modificadas o rechazadas.
    Justifica cada decisión y aplica una a tu diseño. Si elegiste otro caso,
    explica cómo adaptas la sugerencia. Señala un supuesto
